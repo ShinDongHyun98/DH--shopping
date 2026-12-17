@@ -10,5 +10,4 @@
 | marketingskills (53 skills) | github.com/coreyhaines31/marketingskills (skills/*) | 913b902 |
 | humanizer | github.com/blader/humanizer (skills/humanizer) | a7d8ee0 |
 | hyperframes (9 skills) | github.com/heygen-com/hyperframes (skills/*) | 83b6c94 |
-| ponytail (7 skills) | github.com/DietrichGebert/ponytail (skills/*) | c018488 |
-| grill-me | github.com/mattpocock/skills (skills/productivity/grill-me) | 0cf239c |
+| ponytail (5 skills; review and audit removed) | github.com/DietrichGebert/ponytail (skills/*) | c018488 |
